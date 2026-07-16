@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plan de Mantenimiento Vial · Afirmado · MTC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain-overlay" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="topbar__mark">
+    <span class="topbar__mark-km">KM</span>
+    <span class="topbar__mark-num">0+000</span>
+  </div>
+  <div class="topbar__title">
+    <p class="topbar__eyebrow">Reglamento Nacional de Gestión de Infraestructura Vial · MTC</p>
+    <h1>Plan de Mantenimiento Vial <span>— Pavimento Afirmado</span></h1>
+  </div>
+  <nav class="topbar__nav" id="mainNav">
+    <button class="navlink is-active" data-view="inicio">Inicio</button>
+    <button class="navlink" data-view="equipo">Equipo &amp; Capítulos</button>
+    <button class="navlink" data-view="flujo">Flujo de Trabajo</button>
+  </nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="app">
+
+  <!-- ============ VISTA: INICIO ============ -->
+  <section class="view is-active" id="view-inicio" data-view="inicio">
+
+    <section class="hero">
+      <div class="hero__stripes" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="hero__tag">Trabajo grupal · Conservación Vial 2026-I</p>
+        <h2 class="hero__headline">Del Km 3 al Km 17: <br>el tramo que le toca al equipo.</h2>
+        <p class="hero__lede">
+          El esquema oficial del plan tiene 19 capítulos. Los capítulos 1, 2, 18 y 19
+          (carátula, objetivos, conclusiones y recomendaciones) se redactan aparte porque
+          dependen de que todo lo demás esté cerrado. El cuerpo técnico —del
+          <strong>Capítulo 3 al Capítulo 17</strong>— se repartió entre 5 integrantes,
+          combinando temas cortos y largos para que nadie cargue solo con un bloque.
+        </p>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__num">15</span>
+            <span class="stat__label">capítulos técnicos<br>(Cap. 3 – Cap. 17)</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">05</span>
+            <span class="stat__label">integrantes<br>del equipo</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">06</span>
+            <span class="stat__label">tramos de avance<br>(fases de trabajo)</span>
+          </div>
+        </div>
+        <div class="hero__cta">
+          <button class="btn btn--primary" data-goto="equipo">Ver reparto por integrante</button>
+          <button class="btn btn--ghost" data-goto="flujo">Ver flujo de trabajo</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel__head">
+        <span class="chip">Criterio de reparto</span>
+        <h3>Combinado, no por bloques</h3>
+      </div>
+      <div class="rule-grid">
+        <div class="rule">
+          <span class="rule__num">01</span>
+          <p><strong>Dificultad y extensión equilibradas.</strong> Cada integrante recibe una mezcla
+          de capítulos cortos (listas, matrices) y capítulos pesados (estudios de campo, presupuesto,
+          cronograma) para que la carga total sea similar.</p>
+        </div>
+        <div class="rule">
+          <span class="rule__num">02</span>
+          <p><strong>Reparto no secuencial.</strong> Nadie se queda con "todo el bloque de deterioros"
+          o "todo el bloque de presupuesto". Los capítulos de cada persona saltan entre distintas
+          partes del informe.</p>
+        </div>
+        <div class="rule">
+          <span class="rule__num">03</span>
+          <p><strong>Objetivo formativo.</strong> Todos pasan por diagnóstico, por gestión de recursos
+          y por planificación, en lugar de especializarse en una sola pieza del plan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel panel--muted">
+      <div class="panel__head">
+        <span class="chip chip--yellow">Antes de empezar</span>
+        <h3>Lo que no está en el reparto</h3>
+      </div>
+      <p class="note">
+        Los <strong>Capítulos 18 (Conclusiones)</strong> y <strong>19 (Recomendaciones)</strong> no
+        se asignan a un integrante individual: se redactan en conjunto <em>al final</em>, cuando
+        el informe completo ya esté cerrado, porque deben responder directamente a los objetivos
+        planteados en el Capítulo 2 y a los resultados de todos los capítulos anteriores. Igual con
+        la carátula y los anexos técnicos, que se arman con lo que cada integrante vaya entregando.
+        Revisa el detalle en <button class="inline-link" data-goto="flujo">Flujo de Trabajo</button>.
+      </p>
+    </section>
+
+  </section>
+
+  <!-- ============ VISTA: EQUIPO & CAPÍTULOS ============ -->
+  <section class="view" id="view-equipo" data-view="equipo">
+
+    <div class="view-head">
+      <p class="view-head__eyebrow">Reparto de capítulos</p>
+      <h2>Cada integrante, su tramo del informe</h2>
+      <p class="view-head__lede">Toca una tarjeta para ver el detalle: qué contiene el capítulo,
+      qué software se recomienda y qué hay que tener listo antes de escribirlo.</p>
+    </div>
+
+    <div class="team-tabs" id="teamTabs" role="tablist"></div>
+    <div class="team-panels" id="teamPanels"></div>
+
+  </section>
+
+  <!-- ============ VISTA: FLUJO DE TRABAJO ============ -->
+  <section class="view" id="view-flujo" data-view="flujo">
+
+    <div class="view-head">
+      <p class="view-head__eyebrow">Ruta crítica del informe</p>
+      <h2>Qué debe cerrarse primero para no atrasar al resto</h2>
+      <p class="view-head__lede">El plan no se escribe en el orden del índice. Varios capítulos
+      necesitan datos que produce otro capítulo antes. La ruta abajo muestra el orden real de
+      avance, tramo por tramo, para que el informe se entregue completo y a tiempo.</p>
+    </div>
+
+    <div class="route" id="routeTrack"></div>
+
+    <section class="panel panel--muted">
+      <div class="panel__head">
+        <span class="chip chip--green">Cierre del informe</span>
+        <h3>Conclusiones y Recomendaciones van al final</h3>
+      </div>
+      <p class="note">
+        El Capítulo 17 (Indicadores de Seguimiento) cierra el desarrollo técnico. Recién con
+        <strong>todos</strong> los capítulos 3–17 aprobados por el equipo, se redactan en conjunto
+        el <strong>Capítulo 18 (Conclusiones)</strong> —respondiendo a los objetivos del Capítulo 2—
+        y el <strong>Capítulo 19 (Recomendaciones)</strong>. Escribirlos antes arriesga contradecir
+        datos que todavía pueden cambiar (metrados, presupuesto, priorización).
+      </p>
+    </section>
+
+  </section>
+
+</main>
+
+<footer class="sitefoot">
+  <p>Plan de Mantenimiento Vial — Pavimento Afirmado · Trabajo de equipo elaborado conforme al
+  Reglamento Nacional de Gestión de Infraestructura Vial y al Manual de Mantenimiento o
+  Conservación Vial del MTC.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
